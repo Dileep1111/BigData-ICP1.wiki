@@ -4,6 +4,7 @@ Student Id : 16261222.
 Use Case:
 Create a table in cassandra.
 1)Select Query for list the empNum,name,jobtitle,and hiredate of employee from the employee table.
+
 2)List the name,salary of the employees who are clerks.
 3)List the name,job,salary of every employee joined on ‘december 17,1980’.
 4)List name and annual salary of all the employees.
